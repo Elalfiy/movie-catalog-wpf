@@ -1,0 +1,46 @@
+﻿<Page x:Class="Movies.AdminPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Movies"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AdminPage">
+
+    <Grid Background="LightGray">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Label Content="ID" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="30"/>
+        <Label Content="Name" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="30"/>
+        <Label Content="Category" Grid.Row="2" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="30"/>
+
+        <Label Content="Year" Grid.Row="0" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="30"/>
+        <Label Content="Producer" Grid.Row="1" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="30"/>
+
+        <TextBox Name="idtext" Grid.Row="0" Grid.Column="1" Width="170" Height="50" FontSize="18" VerticalContentAlignment="Center"/>
+        <TextBox Name="nametext" Grid.Row="1" Grid.Column="1" Width="170" Height="50" FontSize="18" VerticalContentAlignment="Center"/>
+        <TextBox Name="categorytext" Grid.Row="2" Grid.Column="1" Width="170" Height="50" FontSize="18" VerticalContentAlignment="Center"/>
+
+        <TextBox Name="yeartext" Grid.Row="0" Grid.Column="4" Width="170" Height="50" FontSize="18" VerticalContentAlignment="Center"/>
+        <TextBox Name="producertext" Grid.Row="1" Grid.Column="4" Width="170" Height="50" FontSize="18" VerticalContentAlignment="Center"/>
+
+        <Button Content="Add" Grid.Row="2" Grid.Column="2" Background="Black" FontWeight="Bold" Foreground="White" FontSize="25" Width="150" Height="50"  Click="Add_Button_Click"/>
+        <Button Content="Delete" Grid.Row="2" Grid.Column="3" Background="Black" FontWeight="Bold" Foreground="White" FontSize="25" Width="150" Height="50" Click="Delete_Button_Click" />
+
+        <DataGrid Name="AdDatagrid" Grid.Column="0" Grid.ColumnSpan="4" Grid.Row="3" Grid.RowSpan="3" Margin="15" />
+    </Grid>
+</Page>

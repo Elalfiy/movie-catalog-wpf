@@ -1,0 +1,39 @@
+﻿<Page x:Class="Movies.MovieDetailsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Movies"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="MovieDetailsPage">
+
+    <Grid Background="LightGray">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Label Content="Movie Details" Foreground="Black" FontSize="46" FontWeight="Bold" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" HorizontalAlignment="Center" VerticalAlignment="Center" />
+
+        <Button Content="Back" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Left" Height="40" Width="80" Background="Black" Foreground="White" Margin="10,0,0,0" Click="Button_Click" />
+
+        <Label Content="Name:" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="Category:" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="2" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="Year:" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="3" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="Producer:" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="4" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+        <Label Content="{Binding}" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="{Binding}" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="{Binding}" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="{Binding}" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+    </Grid>
+</Page>
