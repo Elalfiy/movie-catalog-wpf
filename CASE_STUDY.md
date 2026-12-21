@@ -14,3 +14,7 @@ Desktop app to browse movies, with an admin page to add and delete.
 ## Tables
 
 Users, Movies
+
+## Tested
+
+The XAML and C# compile with no errors. Run it from Visual Studio on Windows.
