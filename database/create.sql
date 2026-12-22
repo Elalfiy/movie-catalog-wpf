@@ -1,5 +1,9 @@
 CREATE TABLE Users
 (
+	UserID INT IDENTITY (1,1) PRIMARY KEY,
+	UserEmail NVARCHAR(50),
+	UserName NVARCHAR(50),
+	UserPassword NVARCHAR(50)
 );
 
 CREATE TABLE Movies
@@ -9,5 +13,10 @@ CREATE TABLE Movies
 	MovieCategory NVARCHAR(50),
 	MovieProducer NVARCHAR(50),
 	MovieYear INT,
+	UserID INT,
 	FOREIGN KEY (UserID) REFERENCES Users(UserID)
 );
+
+-- test account
+INSERT INTO Users (UserEmail, UserName, UserPassword) VALUES
+('youssef@test.com', 'Youssef Elalfy', '123456');
