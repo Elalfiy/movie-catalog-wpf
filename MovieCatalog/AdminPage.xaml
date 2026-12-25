@@ -8,7 +8,7 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="AdminPage">
 
-    <Grid Background="LightGray">
+    <Grid Background="#F4F6F8">
         <Grid.ColumnDefinitions>
             <ColumnDefinition/>
             <ColumnDefinition/>
@@ -24,12 +24,12 @@
             <RowDefinition/>
         </Grid.RowDefinitions>
 
-        <Label Content="ID" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="30"/>
-        <Label Content="Name" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="30"/>
-        <Label Content="Category" Grid.Row="2" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="30"/>
+        <Label Content="ID" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+        <Label Content="Name" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+        <Label Content="Category" Grid.Row="2" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="20"/>
 
-        <Label Content="Year" Grid.Row="0" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="30"/>
-        <Label Content="Producer" Grid.Row="1" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="30"/>
+        <Label Content="Year" Grid.Row="0" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+        <Label Content="Producer" Grid.Row="1" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="20"/>
 
         <TextBox Name="idtext" Grid.Row="0" Grid.Column="1" Width="170" Height="50" FontSize="18" VerticalContentAlignment="Center"/>
         <TextBox Name="nametext" Grid.Row="1" Grid.Column="1" Width="170" Height="50" FontSize="18" VerticalContentAlignment="Center"/>
@@ -38,8 +38,8 @@
         <TextBox Name="yeartext" Grid.Row="0" Grid.Column="4" Width="170" Height="50" FontSize="18" VerticalContentAlignment="Center"/>
         <TextBox Name="producertext" Grid.Row="1" Grid.Column="4" Width="170" Height="50" FontSize="18" VerticalContentAlignment="Center"/>
 
-        <Button Content="Add" Grid.Row="2" Grid.Column="2" Background="Black" FontWeight="Bold" Foreground="White" FontSize="25" Width="150" Height="50"  Click="Add_Button_Click"/>
-        <Button Content="Delete" Grid.Row="2" Grid.Column="3" Background="Black" FontWeight="Bold" Foreground="White" FontSize="25" Width="150" Height="50" Click="Delete_Button_Click" />
+        <Button Content="Add" Grid.Row="2" Grid.Column="2" FontWeight="Bold" FontSize="17" Width="150" Height="50"  Click="Add_Button_Click"/>
+        <Button Content="Delete" Grid.Row="2" Grid.Column="3" FontWeight="Bold" FontSize="17" Width="150" Height="50" Click="Delete_Button_Click" />
 
         <DataGrid Name="AdDatagrid" Grid.Column="0" Grid.ColumnSpan="4" Grid.Row="3" Grid.RowSpan="3" Margin="15" />
     </Grid>

@@ -8,7 +8,7 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="MovieDetailsPage">
 
-    <Grid Background="LightGray">
+    <Grid Background="#F4F6F8">
         <Grid.ColumnDefinitions>
             <ColumnDefinition/>
             <ColumnDefinition/>
@@ -21,19 +21,19 @@
             <RowDefinition/>
         </Grid.RowDefinitions>
 
-        <Label Content="Movie Details" Foreground="Black" FontSize="46" FontWeight="Bold" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" HorizontalAlignment="Center" VerticalAlignment="Center" />
+        <Label Content="Movie Details" FontSize="30" FontWeight="Bold" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" HorizontalAlignment="Center" VerticalAlignment="Center" />
 
-        <Button Content="Back" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Left" Height="40" Width="80" Background="Black" Foreground="White" Margin="10,0,0,0" Click="Button_Click" />
+        <Button Content="Back" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Left" Height="40" Width="80" Margin="10,0,0,0" Click="Button_Click" />
 
-        <Label Content="Name:" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-        <Label Content="Category:" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="2" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-        <Label Content="Year:" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="3" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-        <Label Content="Producer:" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="4" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="Name:" FontSize="18" FontWeight="SemiBold" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="Category:" FontSize="18" FontWeight="SemiBold" Grid.Row="2" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="Year:" FontSize="18" FontWeight="SemiBold" Grid.Row="3" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="Producer:" FontSize="18" FontWeight="SemiBold" Grid.Row="4" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
-        <Label Content="{Binding}" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-        <Label Content="{Binding}" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-        <Label Content="{Binding}" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-        <Label Content="{Binding}" Foreground="Black" FontSize="28" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="{Binding}" FontSize="18" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="{Binding}" FontSize="18" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="{Binding}" FontSize="18" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label Content="{Binding}" FontSize="18" FontWeight="SemiBold" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
     </Grid>
 </Page>
