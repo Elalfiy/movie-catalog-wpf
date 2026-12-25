@@ -31,7 +31,7 @@ namespace Movies
             var verify = db.Users.FirstOrDefault(s => s.UserEmail == emailtext.Text && s.UserPassword == passwordtext.Text);
 
            
-            if (emailtext.Text == "admin" && passwordtext.Text == "123")
+            if (emailtext.Text == "admin" && passwordtext.Text == "123456")
             {
                 AdminPage adminPage = new AdminPage();
                 NavigationService.Navigate(adminPage);

@@ -19,4 +19,4 @@ CREATE TABLE Movies
 
 -- test account
 INSERT INTO Users (UserEmail, UserName, UserPassword) VALUES
-('youssef@test.com', 'Youssef Elalfy', '123456');
+('youssefelalfiy1@gmail.com', 'Youssef Elalfy', '123456');
