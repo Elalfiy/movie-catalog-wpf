@@ -12,6 +12,12 @@ namespace Movies
         {
             InitializeComponent();
         }
+        private void UseDemo_Click(object sender, RoutedEventArgs e)
+        {
+            emailtext.Text = "youssefelalfiy1@gmail.com";
+            passwordtext.Password = "123456";
+        }
+
 
         private void SignUp_Button_click(object sender, RoutedEventArgs e)
         {
@@ -28,10 +34,10 @@ namespace Movies
         private void Login_Button_Click(object sender, RoutedEventArgs e)
         {
             
-            var verify = db.Users.FirstOrDefault(s => s.UserEmail == emailtext.Text && s.UserPassword == passwordtext.Text);
+            var verify = db.Users.FirstOrDefault(s => s.UserEmail == emailtext.Text && s.UserPassword == passwordtext.Password);
 
            
-            if (emailtext.Text == "admin" && passwordtext.Text == "123456")
+            if (emailtext.Text == "admin" && passwordtext.Password == "123456")
             {
                 AdminPage adminPage = new AdminPage();
                 NavigationService.Navigate(adminPage);

@@ -9,30 +9,42 @@
       Title="LoginPage">
 
     <Grid Background="#F4F6F8">
+        <Border Background="White" CornerRadius="14" Padding="34,30" Width="430" HorizontalAlignment="Center" VerticalAlignment="Center" BorderBrush="#E3E7EC" BorderThickness="1">
+            <StackPanel>
+                <TextBlock Text="Movie Catalog" FontSize="26" FontWeight="Bold" Foreground="#1F2933" HorizontalAlignment="Center"/>
+                <TextBlock Text="Sign in to browse and manage movies" FontSize="13" Foreground="#6B7785" HorizontalAlignment="Center" Margin="0,4,0,18"/>
 
-        <Grid.ColumnDefinitions>
-            <ColumnDefinition/>
-            <ColumnDefinition/>
-            <ColumnDefinition/>
-        </Grid.ColumnDefinitions>
-        <Grid.RowDefinitions>
-            <RowDefinition/>
-            <RowDefinition/>
-            <RowDefinition/>
-            <RowDefinition/>
-        </Grid.RowDefinitions>
+                <Border Background="#EEF4FB" BorderBrush="#C9DAEE" BorderThickness="1" CornerRadius="10" Padding="14,10" Margin="0,0,0,18">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <StackPanel>
+                            <TextBlock Text="Demo account" FontWeight="SemiBold" Foreground="#2B5C8A" FontSize="13"/>
+                            <TextBlock Text="youssefelalfiy1@gmail.com" Foreground="#4A5563" FontSize="12" Margin="0,3,0,0"/>
+                            <TextBlock Text="Password: 123456" Foreground="#4A5563" FontSize="12"/>
+                        </StackPanel>
+                        <Button Grid.Column="1" Content="Use it" Padding="14,6" VerticalAlignment="Center" Click="UseDemo_Click"/>
+                    </Grid>
+                </Border>
 
-        <Label Content="Login" FontSize="30" FontWeight="Bold" Grid.Row="0" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                <TextBlock Text="Email" FontSize="13" Foreground="#4A5563" Margin="0,0,0,4"/>
+                <TextBox Name="emailtext" Height="38" FontSize="14" VerticalContentAlignment="Center" Padding="8,0"/>
+                <TextBlock Text="Password" FontSize="13" Foreground="#4A5563" Margin="0,12,0,4"/>
+                <PasswordBox Name="passwordtext" Height="38" FontSize="14" VerticalContentAlignment="Center" Padding="8,0"/>
 
-        <Label Content="Email:" FontSize="18" FontWeight="SemiBold" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-        <Label Content="Password:" FontSize="18" FontWeight="SemiBold" Grid.Row="2" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-
-        <TextBox Name="emailtext" Grid.Column="1" Grid.Row="1" Margin="10" Height="55" FontSize="15" VerticalContentAlignment="Center"/>
-        <TextBox Name="passwordtext" Grid.Column="1" Grid.Row="2" Margin="10" Height="55" FontSize="15" VerticalContentAlignment="Center" />
-
-        <Button Content="Login" FontSize="15" FontWeight="Bold" Grid.Row="3" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" Width="150" Height="50" Click="Login_Button_Click"/>
-        <Button Content="Sign up" FontSize="15" FontWeight="Bold" Grid.Row="3" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Width="150" Height="50" Click="SignUp_Button_click"/>
-        <Button Content="Forgot password" FontSize="15" FontWeight="Bold" Grid.Row="3" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" Width="150" Height="50" Click="ForgetPassword_Button_Click"/>
-
+                <Button Content="Login" Height="40" FontSize="15" FontWeight="SemiBold" Margin="0,20,0,0" Click="Login_Button_Click"/>
+                <Grid Margin="0,10,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Button Content="Create account" Height="34" Margin="0,0,5,0" Click="SignUp_Button_click"/>
+                    <Button Grid.Column="1" Content="Forgot password" Height="34" Margin="5,0,0,0" Click="ForgetPassword_Button_Click"/>
+                </Grid>
+                <TextBlock Text="Admin page: admin / 123456" FontSize="11.5" Foreground="#8A94A0" HorizontalAlignment="Center" Margin="0,12,0,0"/>
+            </StackPanel>
+        </Border>
     </Grid>
 </Page>
